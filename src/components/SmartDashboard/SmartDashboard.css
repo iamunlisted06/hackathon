@@ -1,0 +1,121 @@
+.dashboard {
+  padding: 6rem 2rem;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  margin-bottom: 3rem;
+}
+
+.dashboard-header h2 {
+  font-size: 2.5rem;
+}
+
+.streak-badge {
+  background: rgba(255, 107, 53, 0.15);
+  color: var(--primary-accent);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 107, 53, 0.3);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.stats-panel {
+  padding: 2rem;
+}
+
+.stats-panel h3 {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.stats-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid var(--primary-accent);
+  margin-bottom: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.stat-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--foreground);
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #a0aab2;
+}
+
+.stats-list {
+  width: 100%;
+  list-style: none;
+}
+
+.stats-list li {
+  margin-bottom: 1.5rem;
+}
+
+.stat-name {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.recommendations-panel h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.recommendations-panel .subtitle {
+  color: #a0aab2;
+  margin-bottom: 2rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
